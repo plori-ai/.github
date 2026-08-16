@@ -1,8 +1,8 @@
 # plori
 
-**plori (plori.ai): a cloud AI agent with its own computer - persistent disk, real CLI tools, and memory that carry over between sessions.**
+**plori (plori.ai): a cloud AI agent with its own persistent environment - durable disk, real CLI tools, and memory.**
 
-plori provides the agent. Talk to it in a browser, from a terminal, or drive it from your own tools over MCP; it works on its own cloud machine, keeps its files and memory between sessions, and stops billing while it sleeps.
+plori provides the agent. Talk to it in a browser, from a terminal, or drive it from your own tools over MCP; it works in its own cloud environment, keeps its files and memory, and stops billing while it sleeps.
 
 - Website: [plori.ai](https://plori.ai)
 - Connect any MCP client: [plori.ai/mcp](https://plori.ai/mcp)
