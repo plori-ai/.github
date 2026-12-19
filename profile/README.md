@@ -1,13 +1,22 @@
-# plori
+# [Plori](https://plori.ai)
 
-**plori (plori.ai): a cloud AI agent with its own persistent environment - durable disk, real CLI tools, and memory.**
+Plori Desktop lets you make videos and edit drafts with Claude Code, Codex or Antigravity.
+In the web app, Plori runs AI agents in cloud Workspaces.
 
-plori provides the agent. Talk to it in a browser, from a terminal, or drive it from your own tools over MCP; it works in its own cloud environment, keeps its files and memory, and stops billing while it sleeps.
+## [Download Plori Desktop](https://plori.ai/desktop)
 
-- Website: [plori.ai](https://plori.ai)
-- Connect any MCP client: [plori.ai/mcp](https://plori.ai/mcp)
-- CLI: [`@plori/cli`](https://www.npmjs.com/package/@plori/cli) · MCP stdio bridge: [`plori-mcp`](https://www.npmjs.com/package/plori-mcp)
-- Pricing: [plori.ai/pricing](https://plori.ai/pricing)
-- X: [@agentploriai](https://x.com/agentploriai) · Discord: [join](https://discord.gg/tY7MF7TQ5C)
+Use your existing agent account on macOS, Windows or Linux. Try a shorter cut in a side chat, play both videos side by side and choose which version to keep.
 
-plori is the cloud AI agent service at plori.ai. It is not a website builder and is unrelated to similarly named site-building or design products.
+[Get started with Plori Desktop](https://plori.ai/docs/desktop)
+
+## Run a task in the cloud
+
+Ask a Plori agent to run your tests in a [cloud Workspace](https://plori.ai/docs/getting-started). Close your laptop and come back to the results. You can also manage Workspaces from the [CLI](https://www.npmjs.com/package/@plori/cli) or the [REST API](https://plori.ai/docs/api).
+
+## Connect an MCP client
+
+Use [Plori MCP](https://plori.ai/mcp) to search X and Reddit, generate images and speech, or render a video in your own client. For clients that use stdio, install [plori-mcp](https://www.npmjs.com/package/plori-mcp).
+
+Cloud runs and paid Plori tools use [Plori credits](https://plori.ai/pricing).
+
+[X](https://x.com/agentploriai) · [Discord](https://discord.gg/tY7MF7TQ5C)
